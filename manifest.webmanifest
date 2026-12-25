@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Read Books India EV",
+  "short_name": "Read Books India",
+  "description": "Discover Hindi and English books, children's stories, comics, and digital libraries.",
+  "lang": "en-IN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#17213b",
+  "background_color": "#fffaf1",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

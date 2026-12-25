@@ -32,7 +32,7 @@ jobs:
         with:
           enablement: true
       - name: Prepare site
-        run: mkdir public && cp source/index.html public/index.html
+        run: mkdir -p public/icons && cp source/index.html source/manifest.webmanifest source/sw.js public/ && cp source/icons/icon.svg public/icons/
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:

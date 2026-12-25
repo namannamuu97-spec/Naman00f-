@@ -32,7 +32,7 @@ jobs:
         with:
           enablement: true
       - name: Prepare site
-        run: mkdir -p public/icons && cp source/index.html source/manifest.webmanifest source/sw.js public/ && cp source/icons/icon.svg public/icons/
+        run: mkdir -p public/downloads public/icons && cp source/index.html source/manifest.webmanifest source/sw.js public/ && cp source/icons/icon.svg public/icons/ && cp source/downloads/Read-Books-India-EV.apk public/downloads/
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17213b">
+<link rel="icon" href="data:,">
+<title>ReadNest India | Hindi & English Books</title>
+<style>
+:root{--ink:#17213b;--muted:#68738b;--cream:#fffaf1;--paper:#fff;--orange:#f28b42;--teal:#247c78;--line:#e9e3d8}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+header{background:#17213b;color:white;padding:16px max(5%,calc((100% - 1120px)/2));display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.brand{font-weight:900;font-size:23px;letter-spacing:.3px}.brand span{color:#ffbd79}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:#e9edf7;text-decoration:none;font-size:14px}
+main{max-width:1120px;margin:auto;padding:30px 18px 60px}.hero{background:linear-gradient(120deg,#f9d9b6,#f7e9d4 55%,#cfe8df);border-radius:24px;padding:38px 30px;position:relative;overflow:hidden}
+.kicker{font-size:12px;font-weight:800;letter-spacing:2px;color:#8b4c23;text-transform:uppercase}.hero h1{font-size:clamp(32px,6vw,55px);line-height:1.07;margin:12px 0;max-width:700px}.hero p{color:#49556c;max-width:650px;line-height:1.65}.hero .art{position:absolute;right:5%;top:20px;font-size:clamp(75px,14vw,135px);opacity:.7}
+.searchrow{display:flex;gap:10px;margin:24px 0 8px;flex-wrap:wrap}.searchrow input{flex:1;min-width:200px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;font:inherit;background:white}.searchrow select{padding:14px;border:1px solid var(--line);border-radius:12px;background:white;color:var(--ink);font:inherit}
+h2{font-size:25px;margin:34px 0 14px}.sub{color:var(--muted);margin-top:-7px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px}.card{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:19px;display:flex;flex-direction:column;min-height:205px;box-shadow:0 5px 18px #17213b08}.ico{font-size:35px}.pill{font-size:11px;font-weight:800;color:var(--teal);text-transform:uppercase;letter-spacing:1px;margin-top:12px}.card h3{margin:7px 0}.card p{color:var(--muted);font-size:14px;line-height:1.5;flex:1}.link{display:inline-block;text-decoration:none;color:white;background:var(--teal);padding:10px 13px;border-radius:9px;font-weight:750;font-size:13px;align-self:flex-start}.link:hover{background:#195f5c}
+.notice{background:#fff1dc;border:1px solid #f3d7ad;padding:16px;border-radius:14px;color:#674a2d;line-height:1.55;font-size:14px;margin-top:28px}.empty{display:none;color:var(--muted);padding:20px;text-align:center}
+footer{background:#17213b;color:#d8deeb;text-align:center;padding:25px 15px;font-size:13px}footer strong{color:#ffbd79}
+@media(max-width:600px){header{padding:15px 18px}.hero{padding:30px 21px}.hero .art{opacity:.18;right:0}nav{gap:12px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand">📚 ReadNest <span>India</span></div>
+ <nav><a href="#discover">Discover</a><a href="#kids">Kids & Comics</a><a href="#libraries">Libraries</a></nav>
+</header>
+<main>
+<section class="hero">
+ <div class="kicker">A little world of stories</div>
+ <h1>Read more. Imagine more. ✨</h1>
+ <p>Discover Hindi and English reading resources, children’s stories, comics and digital library collections. Find a place to read, learn and explore.</p>
+ <div class="art" aria-hidden="true">📖</div>
+</section>
+<div class="searchrow">
+ <input id="search" type="search" placeholder="Search stories, comics or libraries…" aria-label="Search resources">
+ <select id="language" aria-label="Filter by language">
+  <option value="all">All languages</option>
+  <option value="Hindi">Hindi</option>
+  <option value="English">English</option>
+  <option value="Both">Hindi & English</option>
+ </select>
+</div>
+<section id="discover">
+ <h2>🌟 Discover reading collections</h2>
+ <p class="sub">Choose a collection to explore books and stories on its official website.</p>
+ <div class="grid" id="catalog">
+  <article class="card" data-languages="Both" data-tags="kids Hindi English stories children"><div class="ico">🎨</div><div class="pill">Kids · Hindi & English</div><h3>StoryWeaver</h3><p>Illustrated children’s stories in many Indian languages, including Hindi and English. Many stories are openly licensed.</p><a class="link" href="https://storyweaver.org.in/" target="_blank" rel="noopener">Explore stories ↗</a></article>
+  <article class="card" data-languages="Both" data-tags="kids comics Hindi English stories"><div class="ico">🦸</div><div class="pill">Kids · Comics & stories</div><h3>Amar Chitra Katha</h3><p>Discover Indian illustrated stories, comics and cultural tales. Check the publisher’s official reading options.</p><a class="link" href="https://www.amarchitrakatha.com/" target="_blank" rel="noopener">Visit publisher ↗</a></article>
+  <article class="card" data-languages="Both" data-tags="Hindi English library books education"><div class="ico">🏛️</div><div class="pill">Digital library · India</div><h3>National Digital Library of India</h3><p>Search a wide collection of learning and reading resources from participating institutions.</p><a class="link" href="https://ndl.iitkgp.ac.in/" target="_blank" rel="noopener">Search library ↗</a></article>
+  <article class="card" data-languages="Both" data-tags="Hindi English library books classic public domain"><div class="ico">📚</div><div class="pill">Open library · Hindi & English</div><h3>Internet Archive</h3><p>Explore digitised books and other materials. Availability and borrowing rules vary by item.</p><a class="link" href="https://archive.org/details/texts" target="_blank" rel="noopener">Browse books ↗</a></article>
+  <article class="card" data-languages="English" data-tags="English comics kids stories public domain"><div class="ico">🐻</div><div class="pill">English · Classic books</div><h3>Project Gutenberg</h3><p>Read thousands of free public-domain eBooks, including classic stories for young readers.</p><a class="link" href="https://www.gutenberg.org/" target="_blank" rel="noopener">Read eBooks ↗</a></article>
+  <article class="card" data-languages="Hindi" data-tags="Hindi books stories public domain library"><div class="ico">✍️</div><div class="pill">Hindi · Literature</div><h3>Hindi Wikisource</h3><p>Explore Hindi texts that are available in this community-maintained free library.</p><a class="link" href="https://hi.wikisource.org/" target="_blank" rel="noopener">Read Hindi texts ↗</a></article>
+ </div>
+ <p class="empty" id="empty" role="status" aria-live="polite">No matching collections. Try another search.</p>
+</section>
+<section id="kids">
+ <h2>😂 Kids’ stories & funny comics</h2>
+ <p class="sub">A good place to start for illustrated reading and family-friendly discoveries.</p>
+ <div class="grid">
+  <article class="card"><div class="ico">🐒</div><div class="pill">Funny stories</div><h3>Laugh, read & learn</h3><p>Find playful illustrated stories and light-hearted adventures for young readers.</p><a class="link" href="https://storyweaver.org.in/" target="_blank" rel="noopener">Find stories ↗</a></article>
+  <article class="card"><div class="ico">🧚</div><div class="pill">Story time</div><h3>Fairy tales & adventures</h3><p>Explore classic children’s stories and imaginative adventures in free eBook collections.</p><a class="link" href="https://www.gutenberg.org/ebooks/" target="_blank" rel="noopener">Explore classics ↗</a></article>
+ </div>
+</section>
+<section id="libraries">
+ <h2>🏫 More library discoveries</h2>
+ <div class="grid">
+  <article class="card"><div class="ico">📘</div><div class="pill">India · Learning resources</div><h3>NDLI</h3><p>One searchable gateway to digital learning resources from across institutions.</p><a class="link" href="https://ndl.iitkgp.ac.in/" target="_blank" rel="noopener">Open NDLI ↗</a></article>
+  <article class="card"><div class="ico">🌐</div><div class="pill">Global · Open access</div><h3>Open Library</h3><p>Discover book records and borrowing options. Some titles require a free account and may have limits.</p><a class="link" href="https://openlibrary.org/" target="_blank" rel="noopener">Visit Open Library ↗</a></article>
+ </div>
+</section>
+<div class="notice"><strong>📌 Reading responsibly:</strong> Read books on the official library or publisher websites. This site is a discovery guide and does not upload or distribute copyrighted books. Some resources may require sign-in, have borrowing limits, or be unavailable in your region.</div>
+</main>
+<footer><strong>ReadNest India</strong> · A reader’s corner for Hindi & English books<br>Independent discovery website · Not affiliated with the libraries or publishers listed.</footer>
+<script>
+const search = document.getElementById('search');
+const language = document.getElementById('language');
+const cards = [...document.querySelectorAll('#catalog .card')];
+const empty = document.getElementById('empty');
+
+function filter() {
+  const query = search.value.trim().toLowerCase();
+  const selectedLanguage = language.value;
+  let shown = 0;
+
+  cards.forEach(card => {
+    const text = `${card.textContent} ${card.dataset.tags}`.toLowerCase();
+    const languages = card.dataset.languages.split(/\s+/);
+    const matchesText = text.includes(query);
+    const matchesLanguage =
+      selectedLanguage === 'all' ||
+      languages.includes(selectedLanguage) ||
+      (selectedLanguage !== 'Both' && languages.includes('Both'));
+    const matches = matchesText && matchesLanguage;
+
+    card.style.display = matches ? 'flex' : 'none';
+    if (matches) shown++;
+  });
+
+  empty.style.display = shown ? 'none' : 'block';
+}
+
+search.addEventListener('input', filter);
+language.addEventListener('change', filter);
+</script>
+</body>
+</html>

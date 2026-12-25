@@ -1,7 +1,12 @@
-const CACHE_NAME = 'read-books-india-ev-v1';
+const CACHE_NAME = 'read-books-india-ev-v3';
 const APP_SHELL = [
   './',
   './index.html',
+  './cookie-policy.html',
+  './privacy-policy.html',
+  './terms.html',
+  './disclaimer.html',
+  './copyright.html',
   './manifest.webmanifest',
   './icons/icon.svg'
 ];

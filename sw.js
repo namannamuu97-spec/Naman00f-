@@ -1,4 +1,4 @@
-const CACHE_NAME = 'read-books-india-ev-v3';
+const CACHE_NAME = 'read-books-india-ev-v4';
 const APP_SHELL = [
   './',
   './index.html',
